@@ -2,6 +2,11 @@
 
 What changed in the blocklist on each run, newest first. Only runs that changed the list are recorded, and the last 30 are kept; older changes, and the exact domains added or removed, are in the git history of `domains.txt`.
 
+<!-- entry {"date":"2026-12-05 10:18 UTC","added":62,"removed":0,"total":325356} -->
+## 2026-12-05 10:18 UTC
+
+**+62 added · 0 removed** · 325,356 total
+
 <!-- entry {"date":"2026-12-04 02:54 UTC","added":59,"removed":2,"total":325294} -->
 ## 2026-12-04 02:54 UTC
 
