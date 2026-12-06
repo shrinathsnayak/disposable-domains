@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_on": "2026-12-05T10:18:04.898Z",
-    "total": 325356,
-    "strict_total": 279922,
+    "generated_on": "2026-12-06T09:59:00.212Z",
+    "total": 325391,
+    "strict_total": 279953,
     "source_count": 45,
     "sources": [
       {
@@ -12,15 +12,9 @@
         "status": "ok"
       },
       {
-        "name": "di/martenson-disposable-email-domains",
-        "url": "https://raw.githubusercontent.com/di/martenson-disposable-email-domains/master/disposable_email_blacklist.conf",
-        "raw_count": 2889,
-        "status": "ok"
-      },
-      {
-        "name": "daisy1754/jp-disposable-emails",
-        "url": "https://raw.githubusercontent.com/daisy1754/jp-disposable-emails/master/list.txt",
-        "raw_count": 28,
+        "name": "disposable/disposable-email-domains (MX-verified)",
+        "url": "https://disposable.github.io/disposable-email-domains/domains_mx.txt",
+        "raw_count": 61878,
         "status": "ok"
       },
       {
@@ -30,9 +24,9 @@
         "status": "ok"
       },
       {
-        "name": "unkn0w/disposable-email-domain-list",
-        "url": "https://raw.githubusercontent.com/unkn0w/disposable-email-domain-list/main/domains.txt",
-        "raw_count": 3616,
+        "name": "di/martenson-disposable-email-domains",
+        "url": "https://raw.githubusercontent.com/di/martenson-disposable-email-domains/master/disposable_email_blacklist.conf",
+        "raw_count": 2889,
         "status": "ok"
       },
       {
@@ -44,7 +38,25 @@
       {
         "name": "disposable/disposable-email-domains (TXT)",
         "url": "https://disposable.github.io/disposable-email-domains/domains.txt",
-        "raw_count": 109462,
+        "raw_count": 109581,
+        "status": "ok"
+      },
+      {
+        "name": "unkn0w/disposable-email-domain-list",
+        "url": "https://raw.githubusercontent.com/unkn0w/disposable-email-domain-list/main/domains.txt",
+        "raw_count": 3616,
+        "status": "ok"
+      },
+      {
+        "name": "FGRibreau/mailchecker",
+        "url": "https://raw.githubusercontent.com/FGRibreau/mailchecker/master/list.txt",
+        "raw_count": 57702,
+        "status": "ok"
+      },
+      {
+        "name": "daisy1754/jp-disposable-emails",
+        "url": "https://raw.githubusercontent.com/daisy1754/jp-disposable-emails/master/list.txt",
+        "raw_count": 28,
         "status": "ok"
       },
       {
@@ -54,15 +66,45 @@
         "status": "ok"
       },
       {
-        "name": "disposable/disposable-email-domains (MX-verified)",
-        "url": "https://disposable.github.io/disposable-email-domains/domains_mx.txt",
-        "raw_count": 61795,
-        "status": "ok"
-      },
-      {
         "name": "ivolo/disposable-email-domains",
         "url": "https://raw.githubusercontent.com/ivolo/disposable-email-domains/master/index.json",
         "raw_count": 121557,
+        "status": "ok"
+      },
+      {
+        "name": "jamesonev/disposable-email-domains",
+        "url": "https://gist.githubusercontent.com/jamesonev/7e188c35fd5ca754c970e3a1caf045ef/raw/",
+        "raw_count": 387,
+        "status": "ok"
+      },
+      {
+        "name": "disposable/static-disposable-lists (manual)",
+        "url": "https://raw.githubusercontent.com/disposable/static-disposable-lists/master/manual.txt",
+        "raw_count": 399,
+        "status": "ok"
+      },
+      {
+        "name": "adamloving/disposable-email-domains",
+        "url": "https://gist.githubusercontent.com/adamloving/4401361/raw/",
+        "raw_count": 478,
+        "status": "ok"
+      },
+      {
+        "name": "7c/fakefilter",
+        "url": "https://raw.githubusercontent.com/7c/fakefilter/main/txt/data.txt",
+        "raw_count": 10617,
+        "status": "ok"
+      },
+      {
+        "name": "groundcat/disposable-email-domain-list",
+        "url": "https://raw.githubusercontent.com/groundcat/disposable-email-domain-list/master/domains.txt",
+        "raw_count": 23131,
+        "status": "ok"
+      },
+      {
+        "name": "stopforumspam/toxic_domains",
+        "url": "https://www.stopforumspam.com/downloads/toxic_domains_whole.txt",
+        "raw_count": 87406,
         "status": "ok"
       },
       {
@@ -78,48 +120,6 @@
         "status": "ok"
       },
       {
-        "name": "adamloving/disposable-email-domains",
-        "url": "https://gist.githubusercontent.com/adamloving/4401361/raw/",
-        "raw_count": 478,
-        "status": "ok"
-      },
-      {
-        "name": "7c/fakefilter",
-        "url": "https://raw.githubusercontent.com/7c/fakefilter/main/txt/data.txt",
-        "raw_count": 10622,
-        "status": "ok"
-      },
-      {
-        "name": "FGRibreau/mailchecker",
-        "url": "https://raw.githubusercontent.com/FGRibreau/mailchecker/master/list.txt",
-        "raw_count": 57702,
-        "status": "ok"
-      },
-      {
-        "name": "disposable/static-disposable-lists (manual)",
-        "url": "https://raw.githubusercontent.com/disposable/static-disposable-lists/master/manual.txt",
-        "raw_count": 399,
-        "status": "ok"
-      },
-      {
-        "name": "groundcat/disposable-email-domain-list",
-        "url": "https://raw.githubusercontent.com/groundcat/disposable-email-domain-list/master/domains.txt",
-        "raw_count": 23131,
-        "status": "ok"
-      },
-      {
-        "name": "jamesonev/disposable-email-domains",
-        "url": "https://gist.githubusercontent.com/jamesonev/7e188c35fd5ca754c970e3a1caf045ef/raw/",
-        "raw_count": 387,
-        "status": "ok"
-      },
-      {
-        "name": "stopforumspam/toxic_domains",
-        "url": "https://www.stopforumspam.com/downloads/toxic_domains_whole.txt",
-        "raw_count": 87392,
-        "status": "ok"
-      },
-      {
         "name": "GeroldSetz/emailondeck.com-domains",
         "url": "https://raw.githubusercontent.com/GeroldSetz/emailondeck.com-domains/refs/heads/master/emailondeck.com_domains_from_bdea.cc.txt",
         "raw_count": 1121,
@@ -128,25 +128,7 @@
       {
         "name": "7c/fakefilter (JSON v2)",
         "url": "https://raw.githubusercontent.com/7c/fakefilter/main/json/data_version2.json",
-        "raw_count": 4752,
-        "status": "ok"
-      },
-      {
-        "name": "amieiro/disposable-email-domains",
-        "url": "https://raw.githubusercontent.com/amieiro/disposable-email-domains/master/denyDomains.txt",
-        "raw_count": 233313,
-        "status": "ok"
-      },
-      {
-        "name": "TheDahoom/disposable-email",
-        "url": "https://raw.githubusercontent.com/TheDahoom/disposable-email/main/blacklist.txt",
-        "raw_count": 18,
-        "status": "ok"
-      },
-      {
-        "name": "sublime-security/static-files",
-        "url": "https://raw.githubusercontent.com/sublime-security/static-files/master/disposable_email_providers.txt",
-        "raw_count": 10524,
+        "raw_count": 4751,
         "status": "ok"
       },
       {
@@ -162,9 +144,27 @@
         "status": "ok"
       },
       {
+        "name": "TheDahoom/disposable-email",
+        "url": "https://raw.githubusercontent.com/TheDahoom/disposable-email/main/blacklist.txt",
+        "raw_count": 18,
+        "status": "ok"
+      },
+      {
+        "name": "sublime-security/static-files",
+        "url": "https://raw.githubusercontent.com/sublime-security/static-files/master/disposable_email_providers.txt",
+        "raw_count": 10524,
+        "status": "ok"
+      },
+      {
+        "name": "amieiro/disposable-email-domains",
+        "url": "https://raw.githubusercontent.com/amieiro/disposable-email-domains/master/denyDomains.txt",
+        "raw_count": 233328,
+        "status": "ok"
+      },
+      {
         "name": "andreis/disposable-email-domains",
         "url": "https://raw.githubusercontent.com/andreis/disposable-email-domains/master/domains.txt",
-        "raw_count": 109462,
+        "raw_count": 109581,
         "status": "ok"
       },
       {
@@ -176,13 +176,7 @@
       {
         "name": "kslr/disposable-email-domains",
         "url": "https://raw.githubusercontent.com/kslr/disposable-email-domains/master/list.txt",
-        "raw_count": 149102,
-        "status": "ok"
-      },
-      {
-        "name": "jespernissen/disposable-maildomain-list",
-        "url": "https://raw.githubusercontent.com/jespernissen/disposable-maildomain-list/master/disposable-maildomain-list.txt",
-        "raw_count": 971,
+        "raw_count": 149158,
         "status": "ok"
       },
       {
@@ -192,15 +186,15 @@
         "status": "ok"
       },
       {
-        "name": "tompec/disposable-email-domains",
-        "url": "https://raw.githubusercontent.com/tompec/disposable-email-domains/main/index.json",
-        "raw_count": 136571,
+        "name": "Propaganistas/Laravel-Disposable-Email",
+        "url": "https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/master/domains.json",
+        "raw_count": 109388,
         "status": "ok"
       },
       {
-        "name": "disposable/static-disposable-lists (generator-email-hosts)",
-        "url": "https://raw.githubusercontent.com/disposable/static-disposable-lists/master/generator-email-hosts.txt",
-        "raw_count": 14653,
+        "name": "jespernissen/disposable-maildomain-list",
+        "url": "https://raw.githubusercontent.com/jespernissen/disposable-maildomain-list/master/disposable-maildomain-list.txt",
+        "raw_count": 971,
         "status": "ok"
       },
       {
@@ -210,33 +204,33 @@
         "status": "ok"
       },
       {
+        "name": "disposable/static-disposable-lists (generator-email-hosts)",
+        "url": "https://raw.githubusercontent.com/disposable/static-disposable-lists/master/generator-email-hosts.txt",
+        "raw_count": 14653,
+        "status": "ok"
+      },
+      {
         "name": "inboxes.com",
         "url": "https://inboxes.com/api/v2/domain",
         "raw_count": 18,
         "status": "ok"
       },
       {
-        "name": "Propaganistas/Laravel-Disposable-Email",
-        "url": "https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/master/domains.json",
-        "raw_count": 109388,
+        "name": "tompec/disposable-email-domains",
+        "url": "https://raw.githubusercontent.com/tompec/disposable-email-domains/main/index.json",
+        "raw_count": 136571,
+        "status": "ok"
+      },
+      {
+        "name": "doodad-labs/disposable-email-domains",
+        "url": "https://raw.githubusercontent.com/doodad-labs/disposable-email-domains/main/data/domains.txt",
+        "raw_count": 292521,
         "status": "ok"
       },
       {
         "name": "mailforspams.com",
         "url": "https://mailforspams.com/api/v1/domains",
         "raw_count": 12,
-        "status": "ok"
-      },
-      {
-        "name": "doodad-labs/disposable-email-domains",
-        "url": "https://raw.githubusercontent.com/doodad-labs/disposable-email-domains/main/data/domains.txt",
-        "raw_count": 292462,
-        "status": "ok"
-      },
-      {
-        "name": "adastralab-ai/disposable-email-data",
-        "url": "https://raw.githubusercontent.com/adastralab-ai/disposable-email-data/main/custom.json",
-        "raw_count": 86,
         "status": "ok"
       },
       {
@@ -252,15 +246,15 @@
         "status": "error"
       },
       {
-        "name": "temp-mail.io",
-        "url": "https://api.internal.temp-mail.io/api/v2/domains",
-        "raw_count": 7,
+        "name": "adastralab-ai/disposable-email-data",
+        "url": "https://raw.githubusercontent.com/adastralab-ai/disposable-email-data/main/custom.json",
+        "raw_count": 86,
         "status": "ok"
       },
       {
-        "name": "maliapi.215.im",
-        "url": "https://maliapi.215.im/v1/domains",
-        "raw_count": 311,
+        "name": "temp-mail.io",
+        "url": "https://api.internal.temp-mail.io/api/v2/domains",
+        "raw_count": 7,
         "status": "ok"
       },
       {
@@ -272,7 +266,13 @@
       {
         "name": "DeviceAndBrowserInfo/disposable-email-api",
         "url": "https://deviceandbrowserinfo.com/api/emails/disposable",
-        "raw_count": 50716,
+        "raw_count": 50720,
+        "status": "ok"
+      },
+      {
+        "name": "maliapi.215.im",
+        "url": "https://maliapi.215.im/v1/domains",
+        "raw_count": 309,
         "status": "ok"
       }
     ]
@@ -28704,6 +28704,7 @@
     "acmilanbangilan.cf",
     "acmily.com",
     "acmimail.com",
+    "acmizs.com",
     "acmq8r771l.mailbo.store",
     "acmta.com",
     "acmuci.org",
@@ -31083,6 +31084,7 @@
     "agenstvo-komforta.ru",
     "agent-inbox.codetek.us",
     "agent-stack.jp",
+    "agent-temp-mail.com",
     "agent.blatnet.com",
     "agent.cdfaq.com",
     "agent.cowsnbullz.com",
@@ -36033,6 +36035,7 @@
     "amountsa.online",
     "amourafrique-mali.org",
     "amourafrique.org",
+    "amourhotel.com.tw",
     "amovies.in",
     "amovmails.ru",
     "amovr.site",
@@ -38280,6 +38283,7 @@
     "apb89c96.zscapcut.my.id",
     "apbmaan.cse445.com",
     "apbraintree.com",
+    "apc.edu.pl",
     "apcbz0qo9a.mailbo.store",
     "apcd.online",
     "apcleaningjservice.org",
@@ -41637,6 +41641,7 @@
     "astrevoyance.com",
     "astrial.su",
     "astridferner.com",
+    "astridmail.co.in",
     "astridmyshop.com",
     "astrids.store",
     "astridtiar.art",
@@ -43417,6 +43422,7 @@
     "aviatorgg.com",
     "aviatorpredictor1win.com",
     "aviatorrayban.com",
+    "aviatrixx.online",
     "avibrahimkoyuncu.xyz",
     "avicc.website",
     "avicres.com",
@@ -45748,6 +45754,7 @@
     "b7fk3.anonbox.net",
     "b7fqg.anonbox.net",
     "b7fyclaedz.mailbo.store",
+    "b7g6z.anonbox.net",
     "b7h7uhkunh.mailbo.store",
     "b7hbu.anonbox.net",
     "b7i.accesswiki.net",
@@ -75508,6 +75515,7 @@
     "congketoan.com",
     "congle.us",
     "congmart.live",
+    "congminh.io.vn",
     "congmino4806.a.lofteone.ru",
     "congnghemoi.top",
     "congnghesaigon.net",
@@ -78103,6 +78111,7 @@
     "credyx.info",
     "creechnapkin.website",
     "creedcreatives.org",
+    "creek-pen.app",
     "creek.marksypark.com",
     "creek.poisedtoshrike.com",
     "creekbottomfarm.com",
@@ -83073,6 +83082,7 @@
     "davis-seiley.com",
     "davis.bloghelpjob.online",
     "davis.exchange",
+    "davis.info",
     "davis1.xyz",
     "davisbuckley.com",
     "davisbuilders.net",
@@ -88615,6 +88625,7 @@
     "distraido.online",
     "distraplo.com",
     "distrelec-noroeste.com",
+    "distress.icu",
     "distressed.club",
     "distressed.co.uk",
     "distribity.com",
@@ -108812,6 +108823,7 @@
     "felipealmeyda.ga",
     "felipearon.com",
     "felipecorp.com",
+    "felix-arden.cloud",
     "felixana.cfd",
     "felixandstone.com",
     "felixapartments.com",
@@ -112179,6 +112191,7 @@
     "flschools.org",
     "flshirts.xyz",
     "flshows.com",
+    "flsjr.com",
     "flskdfrr.com",
     "flstudio20.com",
     "flsxnamed.com",
@@ -116719,6 +116732,7 @@
     "fvqpejsutbhtm0ldssl.tk",
     "fvquraksrt.mailbo.store",
     "fvr.freeml.net",
+    "fvron9.tmpeml.com",
     "fvrwpvn3qf.mailbo.store",
     "fvrwskv3.cbawzaos.my.id",
     "fvs7g3vq.yuina.cfd",
@@ -123854,6 +123868,7 @@
     "gmdabuwp64oprljs3f.ml",
     "gmdabuwp64oprljs3f.tk",
     "gmdcblyf2g.mailbo.store",
+    "gmdfcq.disbox.org",
     "gmdhganswer.bond",
     "gmdil.com",
     "gmeail.com",
@@ -148482,6 +148497,7 @@
     "irregemail.ru",
     "irregularshaperug.com",
     "irregumity.ru",
+    "irreligiousmail.com",
     "irremedmail.com",
     "irremismail.com",
     "irremiss.com",
@@ -152754,6 +152770,7 @@
     "jesses.me",
     "jessica514.cf",
     "jessicaamanda.igg.biz",
+    "jessicaell4.buzz",
     "jessicahernanez.xyz",
     "jessicajulian.my.id",
     "jessicalife.com",
@@ -171629,6 +171646,7 @@
     "lindbarsand.tk",
     "linde-welding.cd",
     "linden.com",
+    "lindenarchive23.net",
     "lindenbaumjapan.com",
     "lindenbrookside151.dev",
     "lindencornerbridge.fr",
@@ -178758,6 +178776,7 @@
     "maihienphucthanh.com",
     "maiiamfoodsolutions.com",
     "maiil.pl",
+    "maiil.ru",
     "maiilscores.com",
     "maij.ru",
     "maijaanddan.com",
@@ -182272,6 +182291,7 @@
     "mailer2.ga",
     "mailer2.net",
     "mailer9.net",
+    "mailerchimp.com",
     "mailerde.com",
     "mailerforus.com",
     "mailergame.serveexchange.com",
@@ -195515,6 +195535,7 @@
     "mrotsiz.com",
     "mrotzis.com",
     "mroxis.com",
+    "mrpacktozip.pro",
     "mrpaqyp5.zxzl.botexwya.my.id",
     "mrpara.com",
     "mrpdfmanuales.xyz",
@@ -210104,6 +210125,7 @@
     "oakparkattorneys.com",
     "oakpatch.org",
     "oakridgecollective.sbs",
+    "oakridgenotes.com",
     "oakriver.se",
     "oaks.omond.store",
     "oakshieldroofing.com",
@@ -212416,6 +212438,7 @@
     "old.ploooop.com",
     "old.poisedtoshrike.com",
     "oldacg.com",
+    "oldaen.net",
     "oldamz.com",
     "oldao.com",
     "oldbt.com",
@@ -245033,6 +245056,7 @@
     "rorybd.com",
     "rorywallace.me",
     "ros-nauka.org",
+    "rosa-grove.fr",
     "rosaceans.info",
     "rosadvocati.ru",
     "rosakaa.com",
@@ -254451,6 +254475,7 @@
     "sexical.com",
     "sexini.com",
     "sexinlive.xyz",
+    "sexintens.cam",
     "sexinthewoods.com",
     "sexioisoriog.gr",
     "sexkruiz.ru",
@@ -274177,6 +274202,7 @@
     "tempvault.top",
     "tempverify.com",
     "tempwolf.xyz",
+    "tempx.uk",
     "tempxd.tk",
     "tempxmail.info",
     "tempxzy.net",
@@ -290035,6 +290061,7 @@
     "unreadablemail.ru",
     "unreadamy.com",
     "unreadic.com",
+    "unreaic.com",
     "unrealistimail.com",
     "unrealsoft.tk",
     "unreaseeu.ru",
@@ -294570,6 +294597,7 @@
     "venkena.xyz",
     "venki.slmail.me",
     "venlora.sbs",
+    "venmain.uk",
     "venmirack.cf",
     "venmirack.gq",
     "venmirack.tk",
@@ -295348,6 +295376,7 @@
     "vgdok0x41n.mailbo.store",
     "vgdq1fmhgp.mailbo.store",
     "vge.kotoliol417.shop",
+    "vge.ru",
     "vge88.com",
     "vgegadso.ru",
     "vgein.com",
@@ -310477,6 +310506,7 @@
     "xge3vn0qli.mailbo.store",
     "xgee.emltmp.com",
     "xgenas.com",
+    "xgetgrows.store",
     "xgeuyh.icu",
     "xgf.yoasl.my.id",
     "xgfff.sbs",
@@ -325417,6 +325447,8 @@
     "zz7665.com",
     "zz77.com",
     "zz777br1.com",
+    "zz7c3a91be2d.dynv6.net",
+    "zz88673b230b1f.v6.rocks",
     "zz88bcom.com",
     "zz8lwu0lbp.mailbo.store",
     "zz8ty.com",
@@ -325430,10 +325462,12 @@
     "zzb.lingeringp.com",
     "zzb.quillbot123.com",
     "zzb.xintaitong.com",
+    "zzb8968758f75a.dns.navy",
     "zzbb.cghckqwe.my.id",
     "zzbechwe1g.mailbo.store",
     "zzbv.bual.biz.id",
     "zzcash.ml",
+    "zzce3bd33123b9.dns.army",
     "zzcez3ydkp.mailbo.store",
     "zzcm.dung2tb.io.vn",
     "zzcn.cwlqddoe.my.id",
@@ -325443,6 +325477,7 @@
     "zzdszzv.usa.cc",
     "zzdvzy.jangansharing.my.id",
     "zze.butingquan.com",
+    "zze63a5f5addae.v6.army",
     "zzef.rey678.shop",
     "zzel.aroukhza.web.id",
     "zzem.asloavjm.web.id",
