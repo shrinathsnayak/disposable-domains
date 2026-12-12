@@ -312,3 +312,6 @@ MIT - see [LICENSE](LICENSE).
 ---
 
 Project by [Shrinath Nayak](https://snayak.dev)
+
+<!-- yummyseo link -->
+Also by the same maker: [ReadMyShelf](https://readmyshelf.com): Public bookshelf page you can share or embed
