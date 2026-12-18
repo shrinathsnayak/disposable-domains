@@ -15,10 +15,10 @@
 <!-- STATS_START -->
 | Metric | Value |
 |--------|-------|
-| Disposable Domains | 327,552 |
-| Strict list (2+ sources) | 281,534 |
+| Disposable Domains | 328,164 |
+| Strict list (2+ sources) | 282,257 |
 | Sources | 45 |
-| Generated on | Thu, 17 Dec 2026 08:08:03 GMT |
+| Generated on | Fri, 18 Dec 2026 07:50:35 GMT |
 <!-- STATS_END -->
 
 ---
@@ -28,13 +28,13 @@
 <!-- CHANGES_START -->
 | Run | Added | Removed | Total |
 | --- | ---: | ---: | ---: |
+| 2026-12-18 07:50 UTC | +613 | −1 | 328,164 |
 | 2026-12-17 08:08 UTC | +99 | 0 | 327,552 |
 | 2026-12-16 13:14 UTC | +28 | −1 | 327,453 |
 | 2026-12-15 21:17 UTC | +373 | −1 | 327,426 |
 | 2026-12-14 16:57 UTC | +681 | 0 | 327,054 |
 | 2026-12-13 15:39 UTC | +60 | −3 | 326,373 |
 | 2026-12-12 16:37 UTC | +24 | −1 | 326,316 |
-| 2026-12-11 17:44 UTC | +37 | −2 | 326,293 |
 
 [See the full change report →](CHANGES.md)
 <!-- CHANGES_END -->
