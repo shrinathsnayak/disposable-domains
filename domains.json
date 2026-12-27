@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_on": "2026-12-27T21:13:24.817Z",
+    "generated_on": "2026-12-27T21:24:55.416Z",
     "total": 330061,
     "strict_total": 284063,
     "source_count": 45,
@@ -15,6 +15,12 @@
         "name": "di/martenson-disposable-email-domains",
         "url": "https://raw.githubusercontent.com/di/martenson-disposable-email-domains/master/disposable_email_blacklist.conf",
         "raw_count": 2889,
+        "status": "ok"
+      },
+      {
+        "name": "flotwig/disposable-email-addresses",
+        "url": "https://raw.githubusercontent.com/flotwig/disposable-email-addresses/master/domains.txt",
+        "raw_count": 1034,
         "status": "ok"
       },
       {
@@ -42,9 +48,9 @@
         "status": "ok"
       },
       {
-        "name": "flotwig/disposable-email-addresses",
-        "url": "https://raw.githubusercontent.com/flotwig/disposable-email-addresses/master/domains.txt",
-        "raw_count": 1034,
+        "name": "MattKetmo/EmailChecker",
+        "url": "https://raw.githubusercontent.com/MattKetmo/EmailChecker/master/res/throwaway_domains.txt",
+        "raw_count": 2515,
         "status": "ok"
       },
       {
@@ -54,9 +60,9 @@
         "status": "ok"
       },
       {
-        "name": "MattKetmo/EmailChecker",
-        "url": "https://raw.githubusercontent.com/MattKetmo/EmailChecker/master/res/throwaway_domains.txt",
-        "raw_count": 2515,
+        "name": "jamesonev/disposable-email-domains",
+        "url": "https://gist.githubusercontent.com/jamesonev/7e188c35fd5ca754c970e3a1caf045ef/raw/",
+        "raw_count": 387,
         "status": "ok"
       },
       {
@@ -66,39 +72,15 @@
         "status": "ok"
       },
       {
-        "name": "ivolo/disposable-email-domains",
-        "url": "https://raw.githubusercontent.com/ivolo/disposable-email-domains/master/index.json",
-        "raw_count": 121557,
-        "status": "ok"
-      },
-      {
-        "name": "disposable/static-disposable-lists (manual)",
-        "url": "https://raw.githubusercontent.com/disposable/static-disposable-lists/master/manual.txt",
-        "raw_count": 411,
-        "status": "ok"
-      },
-      {
         "name": "elliotjreed/disposable-emails-filter-php",
         "url": "https://raw.githubusercontent.com/elliotjreed/disposable-emails-filter-php/master/list.txt",
         "raw_count": 12730,
         "status": "ok"
       },
       {
-        "name": "adamloving/disposable-email-domains",
-        "url": "https://gist.githubusercontent.com/adamloving/4401361/raw/",
-        "raw_count": 478,
-        "status": "ok"
-      },
-      {
-        "name": "amieiro/disposable-email-domains",
-        "url": "https://raw.githubusercontent.com/amieiro/disposable-email-domains/master/denyDomains.txt",
-        "raw_count": 237407,
-        "status": "ok"
-      },
-      {
-        "name": "jamesonev/disposable-email-domains",
-        "url": "https://gist.githubusercontent.com/jamesonev/7e188c35fd5ca754c970e3a1caf045ef/raw/",
-        "raw_count": 387,
+        "name": "stopforumspam/toxic_domains",
+        "url": "https://www.stopforumspam.com/downloads/toxic_domains_whole.txt",
+        "raw_count": 87771,
         "status": "ok"
       },
       {
@@ -114,33 +96,27 @@
         "status": "ok"
       },
       {
+        "name": "disposable/static-disposable-lists (manual)",
+        "url": "https://raw.githubusercontent.com/disposable/static-disposable-lists/master/manual.txt",
+        "raw_count": 411,
+        "status": "ok"
+      },
+      {
+        "name": "adamloving/disposable-email-domains",
+        "url": "https://gist.githubusercontent.com/adamloving/4401361/raw/",
+        "raw_count": 478,
+        "status": "ok"
+      },
+      {
+        "name": "ivolo/disposable-email-domains",
+        "url": "https://raw.githubusercontent.com/ivolo/disposable-email-domains/master/index.json",
+        "raw_count": 121557,
+        "status": "ok"
+      },
+      {
         "name": "groundcat/disposable-email-domain-list",
         "url": "https://raw.githubusercontent.com/groundcat/disposable-email-domain-list/master/domains.txt",
         "raw_count": 20535,
-        "status": "ok"
-      },
-      {
-        "name": "7c/fakefilter (JSON v2)",
-        "url": "https://raw.githubusercontent.com/7c/fakefilter/main/json/data_version2.json",
-        "raw_count": 4688,
-        "status": "ok"
-      },
-      {
-        "name": "GeroldSetz/emailondeck.com-domains",
-        "url": "https://raw.githubusercontent.com/GeroldSetz/emailondeck.com-domains/refs/heads/master/emailondeck.com_domains_from_bdea.cc.txt",
-        "raw_count": 1121,
-        "status": "ok"
-      },
-      {
-        "name": "TheDahoom/disposable-email",
-        "url": "https://raw.githubusercontent.com/TheDahoom/disposable-email/main/blacklist.txt",
-        "raw_count": 18,
-        "status": "ok"
-      },
-      {
-        "name": "eser/sanitizer-svc",
-        "url": "https://raw.githubusercontent.com/eser/sanitizer-svc/main/disposable_email_blocklist.conf",
-        "raw_count": 3855,
         "status": "ok"
       },
       {
@@ -150,27 +126,39 @@
         "status": "ok"
       },
       {
+        "name": "7c/fakefilter (JSON v2)",
+        "url": "https://raw.githubusercontent.com/7c/fakefilter/main/json/data_version2.json",
+        "raw_count": 4688,
+        "status": "ok"
+      },
+      {
+        "name": "eser/sanitizer-svc",
+        "url": "https://raw.githubusercontent.com/eser/sanitizer-svc/main/disposable_email_blocklist.conf",
+        "raw_count": 3855,
+        "status": "ok"
+      },
+      {
+        "name": "amieiro/disposable-email-domains",
+        "url": "https://raw.githubusercontent.com/amieiro/disposable-email-domains/master/denyDomains.txt",
+        "raw_count": 237407,
+        "status": "ok"
+      },
+      {
+        "name": "TheDahoom/disposable-email",
+        "url": "https://raw.githubusercontent.com/TheDahoom/disposable-email/main/blacklist.txt",
+        "raw_count": 18,
+        "status": "ok"
+      },
+      {
+        "name": "GeroldSetz/emailondeck.com-domains",
+        "url": "https://raw.githubusercontent.com/GeroldSetz/emailondeck.com-domains/refs/heads/master/emailondeck.com_domains_from_bdea.cc.txt",
+        "raw_count": 1121,
+        "status": "ok"
+      },
+      {
         "name": "sublime-security/static-files",
         "url": "https://raw.githubusercontent.com/sublime-security/static-files/master/disposable_email_providers.txt",
         "raw_count": 10524,
-        "status": "ok"
-      },
-      {
-        "name": "doodad-labs/disposable-email-domains",
-        "url": "https://raw.githubusercontent.com/doodad-labs/disposable-email-domains/main/data/domains.txt",
-        "raw_count": 296698,
-        "status": "ok"
-      },
-      {
-        "name": "Propaganistas/Laravel-Disposable-Email",
-        "url": "https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/master/domains.json",
-        "raw_count": 109388,
-        "status": "ok"
-      },
-      {
-        "name": "castle/disposable-email-domains",
-        "url": "https://raw.githubusercontent.com/castle/disposable-email-domains/master/disposable-email-domains.txt",
-        "raw_count": 1000,
         "status": "ok"
       },
       {
@@ -180,9 +168,21 @@
         "status": "ok"
       },
       {
-        "name": "jespernissen/disposable-maildomain-list",
-        "url": "https://raw.githubusercontent.com/jespernissen/disposable-maildomain-list/master/disposable-maildomain-list.txt",
-        "raw_count": 972,
+        "name": "kslr/disposable-email-domains",
+        "url": "https://raw.githubusercontent.com/kslr/disposable-email-domains/master/list.txt",
+        "raw_count": 153004,
+        "status": "ok"
+      },
+      {
+        "name": "castle/disposable-email-domains",
+        "url": "https://raw.githubusercontent.com/castle/disposable-email-domains/master/disposable-email-domains.txt",
+        "raw_count": 1000,
+        "status": "ok"
+      },
+      {
+        "name": "Propaganistas/Laravel-Disposable-Email",
+        "url": "https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/master/domains.json",
+        "raw_count": 109388,
         "status": "ok"
       },
       {
@@ -192,9 +192,15 @@
         "status": "ok"
       },
       {
-        "name": "tompec/disposable-email-domains",
-        "url": "https://raw.githubusercontent.com/tompec/disposable-email-domains/main/index.json",
-        "raw_count": 138048,
+        "name": "disposable/static-disposable-lists (generator-email-hosts)",
+        "url": "https://raw.githubusercontent.com/disposable/static-disposable-lists/master/generator-email-hosts.txt",
+        "raw_count": 14653,
+        "status": "ok"
+      },
+      {
+        "name": "jespernissen/disposable-maildomain-list",
+        "url": "https://raw.githubusercontent.com/jespernissen/disposable-maildomain-list/master/disposable-maildomain-list.txt",
+        "raw_count": 972,
         "status": "ok"
       },
       {
@@ -204,15 +210,9 @@
         "status": "ok"
       },
       {
-        "name": "kslr/disposable-email-domains",
-        "url": "https://raw.githubusercontent.com/kslr/disposable-email-domains/master/list.txt",
-        "raw_count": 153004,
-        "status": "ok"
-      },
-      {
-        "name": "disposable/static-disposable-lists (generator-email-hosts)",
-        "url": "https://raw.githubusercontent.com/disposable/static-disposable-lists/master/generator-email-hosts.txt",
-        "raw_count": 14653,
+        "name": "doodad-labs/disposable-email-domains",
+        "url": "https://raw.githubusercontent.com/doodad-labs/disposable-email-domains/main/data/domains.txt",
+        "raw_count": 296698,
         "status": "ok"
       },
       {
@@ -228,9 +228,9 @@
         "status": "ok"
       },
       {
-        "name": "stopforumspam/toxic_domains",
-        "url": "https://www.stopforumspam.com/downloads/toxic_domains_whole.txt",
-        "raw_count": 87771,
+        "name": "tompec/disposable-email-domains",
+        "url": "https://raw.githubusercontent.com/tompec/disposable-email-domains/main/index.json",
+        "raw_count": 138048,
         "status": "ok"
       },
       {
@@ -240,9 +240,9 @@
         "status": "ok"
       },
       {
-        "name": "temp-mail.io",
-        "url": "https://api.internal.temp-mail.io/api/v2/domains",
-        "raw_count": 7,
+        "name": "fmail.men",
+        "url": "https://fmail.men/v1/domains",
+        "raw_count": 26,
         "status": "ok"
       },
       {
@@ -252,9 +252,9 @@
         "status": "error"
       },
       {
-        "name": "fmail.men",
-        "url": "https://fmail.men/v1/domains",
-        "raw_count": 26,
+        "name": "temp-mail.io",
+        "url": "https://api.internal.temp-mail.io/api/v2/domains",
+        "raw_count": 7,
         "status": "ok"
       },
       {

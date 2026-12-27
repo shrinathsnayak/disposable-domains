@@ -18,7 +18,7 @@
 | Disposable Domains | 330,061 |
 | Strict list (2+ sources) | 284,063 |
 | Sources | 45 |
-| Generated on | Sun, 27 Dec 2026 21:13:24 GMT |
+| Generated on | Sun, 27 Dec 2026 21:24:55 GMT |
 <!-- STATS_END -->
 
 ---
