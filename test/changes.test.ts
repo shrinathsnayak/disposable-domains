@@ -127,4 +127,10 @@ describe("findSuspiciousChanges", () => {
     };
     assert.deepEqual(findSuspiciousChanges(prev, next, limits), []);
   });
+
+  it("ignores source growth that mostly overlaps existing sources", () => {
+    const prev = { total: 328_916, sources: [src("overlap", 87_735)] };
+    const next = { total: 330_061, sources: [src("overlap", 153_004)] };
+    assert.deepEqual(findSuspiciousChanges(prev, next, limits), []);
+  });
 });

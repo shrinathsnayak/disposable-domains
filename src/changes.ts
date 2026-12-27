@@ -54,6 +54,7 @@ export function findSuspiciousChanges(
 ): string[] {
   const problems: string[] = [];
   const pct = (r: number): string => `${(r * 100).toFixed(1)}%`;
+  const publishedGained = Math.max(0, next.total - prev.total);
 
   const drop = prev.total > 0 ? (prev.total - next.total) / prev.total : 0;
   if (drop > limits.maxTotalDrop) {
@@ -68,7 +69,13 @@ export function findSuspiciousChanges(
     if (!p || p.status !== "ok" || p.raw_count === 0 || s.status !== "ok") continue;
     const gained = s.raw_count - p.raw_count;
     const growth = gained / p.raw_count;
-    if (gained >= limits.minSourceGrowthCount && growth > limits.maxSourceGrowth) {
+    const publishedRatio = gained > 0 ? publishedGained / gained : 0;
+    if (
+      gained >= limits.minSourceGrowthCount &&
+      growth > limits.maxSourceGrowth &&
+      publishedGained >= limits.minSourceGrowthCount &&
+      publishedRatio >= 0.1
+    ) {
       problems.push(
         `${s.name} grew from ${fmt(p.raw_count)} to ${fmt(s.raw_count)} (+${pct(growth)}, limit ${pct(limits.maxSourceGrowth)})`,
       );
